@@ -1,12 +1,12 @@
 # 🍔 SnackFast
 
 <p align="center">
-  <img src="icon-512.png" alt="Logo do SnackFast" width="150">
+  <img src="icon-512.png" alt="Logo do SnackFast" width="160">
 </p>
 
 <p align="center">
   <strong>Pedidos antecipados para cantinas escolares, sem fila.</strong><br>
-  O aluno escolhe o horário, faz o pedido e apresenta um QR Code na retirada.
+  O aluno escolhe os produtos, define o horário de retirada e utiliza um QR Code para retirar o pedido.
 </p>
 
 <p align="center">
@@ -19,98 +19,132 @@
 
 ## 📌 Sobre o projeto
 
-O **SnackFast** é um protótipo de aplicação web voltado para cantinas escolares. A proposta é permitir que o aluno faça seu pedido antecipadamente, escolha o horário de retirada e apresente um QR Code na cantina, reduzindo o tempo gasto em filas.
+O **SnackFast** é um protótipo de aplicação web desenvolvido para facilitar o processo de pedidos em cantinas escolares.
 
-O projeto foi desenvolvido como uma **página web estática**, utilizando HTML, CSS e JavaScript, sem um servidor ou banco de dados externo. Os dados utilizados durante a demonstração ficam armazenados no próprio navegador.
+A proposta é permitir que o aluno escolha seus produtos, faça o pedido antecipadamente e selecione um horário para retirada. Quando o pedido estiver pronto, o aluno apresenta um QR Code na cantina, tornando o processo de retirada mais organizado e reduzindo o tempo gasto em filas.
 
-## 🎯 Objetivos
+O projeto foi desenvolvido como uma aplicação web estática, sem backend ou banco de dados externo. As informações utilizadas durante o funcionamento ficam armazenadas no navegador.
 
-- Reduzir filas e tempo de espera na cantina.
-- Permitir pedidos antecipados.
-- Organizar os pedidos por horário de retirada.
-- Facilitar o controle de estoque pela cantina.
-- Permitir acompanhamento dos pedidos.
-- Criar uma experiência simples para alunos e responsáveis.
-- Demonstrar, em um protótipo funcional, como seria o fluxo principal do SnackFast.
+## 🎯 Objetivo
+
+O principal objetivo do SnackFast é melhorar a experiência dos alunos e a organização da cantina por meio da antecipação dos pedidos.
+
+A aplicação busca:
+
+- reduzir filas e tempo de espera;
+- permitir pedidos antecipados;
+- organizar os pedidos por horário de retirada;
+- facilitar o controle de estoque;
+- permitir o acompanhamento dos pedidos;
+- oferecer ferramentas para responsáveis acompanharem os gastos;
+- centralizar o processo de pedido e retirada em uma única aplicação.
 
 ## ⚙️ Tecnologias utilizadas
 
 | Tecnologia | Utilização |
 |---|---|
-| **HTML5** | Estrutura da aplicação e componentes da interface |
-| **CSS3** | Layout, responsividade, temas e acessibilidade visual |
-| **JavaScript** | Regras de negócio, interação e gerenciamento dos dados |
-| **Web Storage** | `localStorage` e `sessionStorage` para armazenamento local |
-| **PWA** | Instalação como aplicativo e funcionamento offline |
-| **Service Worker** | Cache dos arquivos e suporte ao uso sem internet |
-| **QR Code** | Identificação e validação dos pedidos na retirada |
-| **GitHub Pages** | Publicação da aplicação na web |
+| **HTML5** | Estrutura das páginas e componentes da aplicação |
+| **CSS3** | Interface, responsividade, temas e elementos visuais |
+| **JavaScript** | Lógica da aplicação e interação com o usuário |
+| **LocalStorage** | Armazenamento dos principais dados do sistema |
+| **SessionStorage** | Controle de sessão e informações temporárias |
+| **PWA** | Recursos de instalação e funcionamento offline |
+| **Service Worker** | Cache e suporte ao funcionamento sem internet |
+| **QR Code** | Identificação e validação dos pedidos |
+| **GitHub Pages** | Hospedagem da aplicação |
 
-## 👥 Perfis do sistema
+## 👥 Perfis de usuário
 
-O protótipo possui três tipos principais de usuários:
+O SnackFast possui três perfis principais.
 
 ### 👨‍🎓 Aluno
 
 O aluno pode:
 
-- criar/acessar sua conta;
-- consultar o cardápio;
-- pesquisar produtos;
-- favoritar itens;
-- adicionar produtos à sacola;
-- escolher horário de retirada;
+- acessar sua conta;
+- consultar e pesquisar o cardápio;
+- favoritar produtos;
+- adicionar itens à sacola;
+- escolher o horário de retirada;
 - realizar pedidos;
-- escolher entre saldo, Pix ou cartão;
+- escolher a forma de pagamento;
 - acompanhar o status do pedido;
 - visualizar o QR Code para retirada;
-- cancelar pedidos dentro das regras do sistema;
+- cancelar pedidos de acordo com as regras do sistema;
 - avaliar pedidos;
 - consultar sua carteira e movimentações.
 
 ### 👨‍👩‍👧 Responsável
 
-O responsável pode:
+O responsável possui recursos voltados ao acompanhamento dos alunos, como:
 
-- cadastrar contas para seus filhos;
-- acompanhar o saldo;
-- realizar recargas;
-- atender solicitações de recarga;
-- definir limite diário de gastos;
-- bloquear produtos;
-- bloquear ingredientes;
-- consultar gastos dos últimos 7 dias;
-- visualizar o histórico de consumo.
+- cadastro de contas de filhos;
+- acompanhamento de saldo;
+- realização de recargas;
+- atendimento de solicitações de recarga;
+- definição de limite diário de gastos;
+- bloqueio de produtos;
+- bloqueio de ingredientes;
+- consulta de gastos;
+- histórico de consumo.
 
 ### 🏪 Funcionário da cantina
 
-O funcionário pode:
+A área da cantina permite:
 
-- acompanhar o painel de pedidos;
+- acompanhar os pedidos;
 - visualizar a fila de retirada;
 - alterar o status dos pedidos;
 - pausar ou reabrir novos pedidos;
 - cancelar pedidos;
-- gerenciar produtos;
-- controlar estoque;
-- configurar horário de funcionamento;
-- alterar o código de acesso para funcionários;
-- exportar os pedidos do dia em CSV;
-- validar o QR Code no momento da retirada.
+- cadastrar e gerenciar produtos;
+- controlar o estoque;
+- configurar horários de funcionamento;
+- alterar o código de acesso dos funcionários;
+- exportar os pedidos;
+- validar os QR Codes durante a retirada.
 
-## 📱 Recursos adicionais
+## 🛒 Funcionamento do pedido
 
-### Modo demonstração
-
-Para facilitar a apresentação do projeto, existe um modo de demonstração.
-
-Adicione `#demo` ao final do endereço da aplicação:
+O fluxo principal do pedido funciona da seguinte forma:
 
 ```text
-https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/#demo
+Aluno
+  ↓
+Consulta o cardápio
+  ↓
+Escolhe os produtos
+  ↓
+Adiciona à sacola
+  ↓
+Escolhe o horário de retirada
+  ↓
+Confirma o pedido
+  ↓
+Pedido agendado
+  ↓
+Cantina prepara o pedido
+  ↓
+Pedido pronto
+  ↓
+Aluno apresenta o QR Code
+  ↓
+Pedido validado e entregue
 ```
 
-Nesse modo são disponibilizadas contas de teste e recursos específicos para demonstração.
+Esse fluxo permite que a cantina tenha uma visão mais organizada dos pedidos e que o aluno saiba quando deve realizar a retirada.
+
+## 📱 Modo demonstração
+
+O projeto possui um modo de demonstração desenvolvido para facilitar a apresentação e os testes da aplicação.
+
+Ele pode ser acessado adicionando `#demo` ao final do endereço da aplicação:
+
+```text
+https://SEU-USUARIO.github.io/snackfast/#demo
+```
+
+O modo demonstração disponibiliza contas de teste e alguns dados pré-configurados.
 
 **Senha das contas de demonstração:** `123`
 
@@ -121,50 +155,66 @@ Contas disponíveis:
 - `pai@demo.com` — responsável
 - `cantina@demo.com` — funcionário da cantina
 
-O modo demonstração também disponibiliza um relógio simulado e dados de exemplo para facilitar os testes.
+Também é disponibilizado um relógio simulado e dados de exemplo para facilitar a demonstração.
 
-> Sem `#demo`, esses recursos não são exibidos.
+## 📲 PWA
 
-## 📲 PWA e funcionamento offline
+O SnackFast possui recursos de **Progressive Web App (PWA)**.
 
-O projeto possui características de **Progressive Web App (PWA)**.
+O arquivo `manifest.webmanifest` contém as informações utilizadas para instalação e identificação da aplicação, enquanto o `sw.js` é responsável pelo Service Worker e pelo armazenamento em cache dos arquivos necessários.
 
-O arquivo `manifest.webmanifest` define informações como nome, ícones, orientação e aparência da aplicação.
+Com isso, a aplicação pode apresentar comportamento semelhante ao de um aplicativo instalado e continuar funcionando em situações sem conexão, dentro das limitações de uma aplicação estática.
 
-O `sw.js` funciona como **Service Worker**, mantendo arquivos essenciais em cache e permitindo que o aplicativo continue abrindo mesmo sem conexão em situações compatíveis.
+## 💾 Armazenamento
 
-O leitor de QR Code utiliza o recurso nativo `BarcodeDetector` quando disponível. Em navegadores que não possuem esse recurso, o projeto pode carregar a biblioteca `jsQR` pela CDN do Cloudflare na primeira utilização.
+Como o SnackFast não possui um servidor próprio, os dados são armazenados localmente no navegador.
 
-## 💾 Armazenamento dos dados
+O projeto utiliza:
 
-Como o projeto não possui backend, os dados são armazenados no navegador do usuário.
+- **`localStorage`** para os principais dados da aplicação, como usuários, produtos, pedidos, estoque e movimentações;
+- **`sessionStorage`** para informações relacionadas à sessão e ao funcionamento temporário da aplicação.
 
-- `localStorage`: dados principais da aplicação, como usuários, produtos, pedidos, estoque e movimentações.
-- `sessionStorage`: sessão da aba e informações relacionadas ao modo demonstração.
+Também existe um sistema de **exportação e importação de backup em JSON**, permitindo salvar os dados utilizados no navegador e restaurá-los posteriormente.
 
-Por isso, os dados de um dispositivo não aparecem automaticamente em outro dispositivo.
+## 📷 QR Code
 
-A aplicação também possui uma opção para **exportar e importar um backup em JSON**, disponível na área de dados do sistema.
+O QR Code é utilizado como identificação do pedido no momento da retirada.
 
-## 🧪 Pagamentos
+Depois que o pedido é confirmado, o sistema gera um código que pode ser apresentado pelo aluno na cantina. O funcionário pode realizar a leitura e validar o pedido antes da entrega.
 
-O Pix e o cartão presentes no protótipo são **simulações**.
+A aplicação utiliza o recurso `BarcodeDetector` quando disponível. Em navegadores que não possuem esse recurso, pode utilizar a biblioteca `jsQR` como alternativa.
 
-Não existe integração com uma instituição financeira, gateway de pagamento ou sistema bancário real.
+Também existem outras formas de informar o código caso a leitura pela câmera não esteja disponível.
 
-## ⚠️ Limitações do protótipo
+## 💳 Pagamentos
 
-Por ser uma aplicação estática e sem backend:
+O sistema possui opções de pagamento por saldo, Pix e cartão.
 
-- os dados ficam somente no navegador utilizado;
-- pedidos não são compartilhados entre dispositivos;
-- os dados podem ser alterados pelo próprio navegador;
-- Pix e cartão são simulados;
-- não existe autenticação real em servidor;
+No estado atual do projeto, **Pix e cartão são simulados**. Não existe integração com bancos, instituições financeiras ou gateways de pagamento.
+
+O objetivo é representar o fluxo de pagamento dentro do protótipo.
+
+## 📦 Controle de estoque
+
+A área da cantina possui um sistema de gerenciamento de produtos e estoque.
+
+É possível cadastrar produtos, definir preços, categorias, ingredientes, alérgenos e quantidade disponível.
+
+Quando um pedido é concluído e retirado, a quantidade correspondente dos produtos é atualizada no estoque.
+
+## ⚠️ Limitações
+
+Por se tratar de um protótipo desenvolvido sem backend, algumas limitações existem:
+
+- os dados ficam armazenados somente no navegador;
+- os dados não são sincronizados automaticamente entre dispositivos;
+- os pagamentos não são reais;
 - não existe banco de dados externo;
-- o sistema não deve ser utilizado como aplicação de produção.
+- não existe autenticação realizada por um servidor;
+- os dados podem ser modificados diretamente pelo navegador;
+- o sistema não está preparado para utilização em produção.
 
-O objetivo principal é demonstrar o funcionamento e o fluxo da solução.
+Essas limitações fazem parte da proposta atual do projeto.
 
 ## 📁 Estrutura do projeto
 
@@ -175,75 +225,53 @@ snackfast/
 ├── sw.js
 ├── icon-192.png
 ├── icon-512.png
-└── README.md
+├── README.md
+└── DOCUMENTACAO.md
 ```
 
-O projeto foi mantido propositalmente simples: a maior parte da aplicação está concentrada no `index.html`, enquanto o `manifest.webmanifest`, o `sw.js` e os ícones complementam os recursos de PWA.
+A maior parte da aplicação está concentrada no `index.html`. Os demais arquivos complementam a aplicação, principalmente os recursos relacionados ao PWA, ícones e documentação.
 
-## 🚀 Como executar localmente
+## 🖥️ Execução
 
-Como o projeto é estático, é possível abrir o `index.html` diretamente no navegador para testar grande parte das funcionalidades.
+O SnackFast é uma aplicação web estática e pode ser executado diretamente em um navegador.
 
-Para testar corretamente recursos relacionados a **Service Worker/PWA**, recomenda-se executar o projeto através de um servidor local.
+Para o funcionamento completo dos recursos relacionados ao PWA e ao Service Worker, é recomendado utilizar um servidor local durante o desenvolvimento.
 
-Uma opção simples é utilizar o **Live Server** no Visual Studio Code.
+A aplicação também está publicada utilizando **GitHub Pages**.
 
-## 🌐 Como publicar no GitHub Pages
+## 📚 Documentação
 
-1. Crie um novo repositório no GitHub.
-2. Escolha um nome para o repositório, por exemplo:
-   `snackfast`
-3. Envie os arquivos do projeto para a raiz do repositório.
-4. Faça o commit.
-5. No GitHub, acesse:
+A documentação do projeto apresenta de forma mais detalhada o desenvolvimento e o funcionamento da aplicação, incluindo:
 
-```text
-Settings → Pages
-```
+- introdução;
+- objetivos;
+- tecnologias utilizadas;
+- perfis de usuário;
+- principais funcionalidades;
+- fluxo dos pedidos;
+- armazenamento dos dados;
+- QR Code;
+- testes;
+- limitações;
+- possíveis melhorias.
 
-6. Em **Build and deployment**, selecione:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`
-   - **Folder:** `/ (root)`
-7. Salve as configurações.
-8. O GitHub Pages irá gerar o endereço do projeto.
+O arquivo está disponível no próprio repositório em:
 
-O endereço normalmente seguirá este padrão:
+**`DOCUMENTACAO.md`**
 
-```text
-https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
-```
+## 🔮 Possíveis melhorias
 
-## 📚 Documentação do projeto
+Entre as principais possibilidades para uma futura versão do SnackFast estão:
 
-Para a documentação acadêmica, recomenda-se registrar:
-
-1. **Introdução** — apresentação do problema e da proposta do SnackFast.
-2. **Objetivo** — o que o sistema pretende solucionar.
-3. **Tecnologias utilizadas** — HTML, CSS, JavaScript, PWA e demais recursos.
-4. **Desenvolvimento** — explicação das telas e principais funcionalidades.
-5. **Perfis de usuário** — aluno, responsável e funcionário.
-6. **Funcionamento** — fluxo de pedido, pagamento simulado, QR Code e retirada.
-7. **Armazenamento** — explicação do uso de `localStorage` e `sessionStorage`.
-8. **Testes** — exemplos de testes realizados durante o desenvolvimento.
-9. **Limitações** — o que o protótipo ainda não possui.
-10. **Conclusão** — resultados obtidos e possíveis melhorias futuras.
-
-A documentação não precisa explicar cada linha do código. O ideal é explicar **o que foi desenvolvido, por que foi desenvolvido e como o sistema funciona**, utilizando capturas de tela para mostrar as principais partes da aplicação.
-
-## 🔮 Possíveis melhorias futuras
-
-Entre as evoluções possíveis estão:
-
-- criação de um backend;
+- desenvolvimento de um backend;
 - utilização de banco de dados;
 - autenticação real de usuários;
 - integração com pagamentos reais;
 - sincronização dos dados entre dispositivos;
+- sistema de notificações;
 - painel administrativo mais completo;
-- notificações para alunos e responsáveis;
-- maior controle de permissões;
-- hospedagem de uma API própria para o sistema.
+- controle avançado de permissões;
+- criação de uma API própria.
 
 ## 👨‍💻 Projeto acadêmico
 
